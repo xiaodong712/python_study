@@ -1,0 +1,9 @@
+# 数据库文件
+*.db
+
+# 脚本输出
+output.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
